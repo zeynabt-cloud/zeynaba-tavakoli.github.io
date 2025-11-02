@@ -1,0 +1,575 @@
+// Modern Project data with English content
+const projects = [
+    {
+        id: 1,
+        title: "Modern Northern Villa",
+        category: "Residential",
+        image: "imgs/project1_custom.jpg",
+        description: "A modern villa featuring minimalist design and open spaces that perfectly blend nature with contemporary architecture.",
+        year: "2024",
+        area: "450 sqm",
+        location: "Lakeside, Canada"
+    },
+    {
+        id: 2,
+        title: "Downtown Office Tower",
+        category: "Commercial",
+        image: "imgs/modern_glass_commercial_office_building_architecture.jpg",
+        description: "A glass-clad office building with sustainable design principles, representing the future of green architecture.",
+        year: "2023",
+        area: "2,200 sqm",
+        location: "Manhattan, NYC"
+    },
+    {
+        id: 3,
+        title: "Historic House Renovation",
+        category: "Renovation",
+        image: "imgs/modern_wavy_cultural_community_center_architecture_waterfront.jpg",
+        description: "Restoration of a historic home preserving traditional character while integrating modern amenities and functionality.",
+        year: "2023",
+        area: "320 sqm",
+        location: "Boston, MA"
+    },
+    {
+        id: 4,
+        title: "Community Cultural Center",
+        category: "Public",
+        image: "imgs/modern_concrete_cultural_community_center_architecture.jpg",
+        description: "Flexible cultural center designed to meet diverse community needs with adaptable spaces for various activities.",
+        year: "2024",
+        area: "1,800 sqm",
+        location: "Portland, OR"
+    },
+    {
+        id: 5,
+        title: "Seaside Boutique Hotel",
+        category: "Hospitality",
+        image: "imgs/modern_seaside_boutique_hotel_terrace_view.jpg",
+        description: "Boutique hotel with timber facade design harmoniously integrated with the coastal natural environment.",
+        year: "2024",
+        area: "850 sqm",
+        location: "Malibu, CA"
+    },
+    {
+        id: 6,
+        title: "Urban Sports Complex",
+        category: "Sports",
+        image: "imgs/luxury_apartment_building_modern_architecture_dusk.jpg",
+        description: "Modern sports complex with comprehensive facilities and efficient design for various athletic activities.",
+        year: "2023",
+        area: "3,500 sqm",
+        location: "Denver, CO"
+    },
+    {
+        id: 7,
+        title: "Eco-Friendly Apartment Complex",
+        category: "Residential",
+        image: "imgs/modern_glass_commercial_office_building_architecture.jpg",
+        description: "Sustainable residential development with green roofs, solar panels, and energy-efficient systems.",
+        year: "2024",
+        area: "1,200 sqm",
+        location: "San Francisco, CA"
+    },
+    {
+        id: 8,
+        title: "Minimalist Art Gallery",
+        category: "Cultural",
+        image: "imgs/modern_concrete_cultural_community_center_architecture.jpg",
+        description: "Clean-lined art gallery designed to showcase contemporary artworks in an immersive environment.",
+        year: "2023",
+        area: "650 sqm",
+        location: "Los Angeles, CA"
+    }
+];
+
+// Modern DOM elements
+const navbar = document.querySelector('.navbar');
+const navLinks = document.querySelectorAll('.nav-link');
+const projectsGrid = document.getElementById('projects-grid');
+const modal = document.getElementById('project-modal');
+const modalImage = document.getElementById('modal-image');
+const modalTitle = document.getElementById('modal-title');
+const modalDescription = document.getElementById('modal-description');
+const modalCategory = document.getElementById('modal-category');
+const modalYear = document.getElementById('modal-year');
+const modalArea = document.getElementById('modal-area');
+const modalLocation = document.getElementById('modal-location');
+const closeButton = document.querySelector('.modal-close');
+const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
+
+// Initialize the modern website
+document.addEventListener('DOMContentLoaded', function() {
+    loadProjects();
+    setupScrollEffects();
+    setupNavigation();
+    setupModal();
+    setupContactForm();
+    setupScrollAnimations();
+    setupMobileMenu();
+});
+
+// Load projects into modern grid
+function loadProjects() {
+    projectsGrid.innerHTML = '';
+    
+    projects.forEach((project, index) => {
+        const projectCard = createProjectCard(project);
+        // Stagger animation
+        projectCard.style.animationDelay = `${index * 0.1}s`;
+        projectsGrid.appendChild(projectCard);
+    });
+}
+
+// Create modern project card element
+function createProjectCard(project) {
+    const card = document.createElement('div');
+    card.className = 'project-card';
+    card.onclick = () => openModal(project);
+    
+    card.innerHTML = `
+        <img src="${project.image}" alt="${project.title}" class="project-image" loading="lazy">
+        <div class="project-overlay">
+            <h3 class="project-title">${project.title}</h3>
+            <p class="project-category">${project.category}</p>
+        </div>
+    `;
+    
+    return card;
+}
+
+// Modern scroll effects
+function setupScrollEffects() {
+    let lastScrollY = window.scrollY;
+    
+    window.addEventListener('scroll', () => {
+        const currentScrollY = window.scrollY;
+        
+        // Navbar scroll effect with glass morphism
+        if (currentScrollY > 100) {
+            navbar.classList.add('scrolled');
+        } else {
+            navbar.classList.remove('scrolled');
+        }
+        
+        lastScrollY = currentScrollY;
+    });
+}
+
+// Modern navigation setup
+function setupNavigation() {
+    // Smooth scrolling for navigation links
+    navLinks.forEach(link => {
+        link.addEventListener('click', (e) => {
+            e.preventDefault();
+            const targetId = link.getAttribute('href');
+            const targetSection = document.querySelector(targetId);
+            
+            if (targetSection) {
+                const offsetTop = targetSection.offsetTop - 80;
+                window.scrollTo({
+                    top: offsetTop,
+                    behavior: 'smooth'
+                });
+            }
+            
+            updateActiveLink(link);
+        });
+    });
+    
+    // Update active link based on scroll position
+    const sections = document.querySelectorAll('section[id]');
+    
+    window.addEventListener('scroll', () => {
+        const scrollPos = window.scrollY + 150;
+        
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop;
+            const sectionHeight = section.offsetHeight;
+            const sectionId = section.getAttribute('id');
+            
+            if (scrollPos >= sectionTop && scrollPos < sectionTop + sectionHeight) {
+                const correspondingLink = document.querySelector(`.nav-link[href="#${sectionId}"]`);
+                if (correspondingLink) {
+                    updateActiveLink(correspondingLink);
+                }
+            }
+        });
+    });
+}
+
+// Update active navigation link
+function updateActiveLink(activeLink) {
+    navLinks.forEach(link => link.classList.remove('active'));
+    activeLink.classList.add('active');
+}
+
+// Modern modal setup
+function setupModal() {
+    if (closeButton) {
+        closeButton.onclick = closeModal;
+    }
+    
+    modal.onclick = (e) => {
+        if (e.target === modal) {
+            closeModal();
+        }
+    };
+    
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modal.style.display === 'flex') {
+            closeModal();
+        }
+    });
+}
+
+// Open modern project modal
+function openModal(project) {
+    modalImage.src = project.image;
+    modalImage.alt = project.title;
+    modalTitle.textContent = project.title;
+    modalDescription.textContent = project.description;
+    modalCategory.textContent = project.category;
+    modalYear.textContent = project.year;
+    modalArea.textContent = project.area;
+    modalLocation.textContent = project.location;
+    
+    modal.style.display = 'flex';
+    document.body.style.overflow = 'hidden';
+}
+
+// Close modal
+function closeModal() {
+    modal.style.display = 'none';
+    document.body.style.overflow = 'auto';
+}
+
+// Modern smooth scroll to projects
+function scrollToProjects() {
+    const projectsSection = document.getElementById('projects');
+    if (projectsSection) {
+        const offsetTop = projectsSection.offsetTop - 80;
+        window.scrollTo({
+            top: offsetTop,
+            behavior: 'smooth'
+        });
+    }
+}
+
+// Modern smooth scroll to contact
+function scrollToContact() {
+    const contactSection = document.getElementById('contact');
+    if (contactSection) {
+        const offsetTop = contactSection.offsetTop - 80;
+        window.scrollTo({
+            top: offsetTop,
+            behavior: 'smooth'
+        });
+    }
+}
+
+// Modern contact form setup
+function setupContactForm() {
+    const contactForm = document.querySelector('.contact-form');
+    
+    contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        
+        // Get form data
+        const formInputs = contactForm.querySelectorAll('input, textarea, select');
+        const formData = {};
+        
+        formInputs.forEach(input => {
+            if (input.type === 'radio' || input.type === 'checkbox') {
+                if (input.checked) {
+                    formData[input.name] = input.value;
+                }
+            } else {
+                formData[input.name || input.placeholder] = input.value;
+            }
+        });
+        
+        // Validate required fields
+        const requiredFields = contactForm.querySelectorAll('[required]');
+        let isValid = true;
+        
+        requiredFields.forEach(field => {
+            if (!field.value.trim()) {
+                isValid = false;
+                field.style.borderColor = '#ef4444';
+                field.focus();
+            } else {
+                field.style.borderColor = '#e5e7eb';
+            }
+        });
+        
+        if (!isValid) {
+            showNotification('Please fill in all required fields.', 'error');
+            return;
+        }
+        
+        // Show loading state
+        const submitButton = contactForm.querySelector('.cta-button');
+        const originalText = submitButton.innerHTML;
+        
+        submitButton.innerHTML = '<span>Sending...</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" class="animate-spin"><circle cx="12" cy="12" r="10" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-dasharray="60" stroke-dashoffset="60" transform="rotate(0 12 12)"/></svg>';
+        submitButton.disabled = true;
+        
+        // Simulate form submission
+        setTimeout(() => {
+            showNotification('Thank you for your message! We will get back to you soon.', 'success');
+            contactForm.reset();
+            submitButton.innerHTML = originalText;
+            submitButton.disabled = false;
+        }, 2000);
+    });
+}
+
+// Modern mobile menu setup
+function setupMobileMenu() {
+    if (!mobileMenuToggle) return;
+    
+    mobileMenuToggle.addEventListener('click', () => {
+        mobileMenuToggle.classList.toggle('active');
+        // Add mobile menu functionality here if needed
+    });
+}
+
+// Modern scroll animations
+function setupScrollAnimations() {
+    const animateElements = document.querySelectorAll(
+        '.service-card, .about-description, .contact-item, .process-step, .feature-item'
+    );
+    
+    const animationObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.opacity = '1';
+                entry.target.style.transform = 'translateY(0)';
+            }
+        });
+    }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    });
+    
+    animateElements.forEach((el, index) => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(30px)';
+        el.style.transition = `opacity 0.6s ease-out ${index * 0.1}s, transform 0.6s ease-out ${index * 0.1}s`;
+        animationObserver.observe(el);
+    });
+}
+
+// Modern notification system
+function showNotification(message, type = 'info') {
+    const notification = document.createElement('div');
+    notification.className = `notification notification-${type}`;
+    notification.innerHTML = `
+        <div class="notification-content">
+            <span class="notification-message">${message}</span>
+            <button class="notification-close" onclick="this.parentElement.parentElement.remove()">×</button>
+        </div>
+    `;
+    
+    // Add styles
+    notification.style.cssText = `
+        position: fixed;
+        top: 100px;
+        right: 20px;
+        z-index: 10000;
+        background: ${type === 'success' ? '#10b981' : type === 'error' ? '#ef4444' : '#3b82f6'};
+        color: white;
+        padding: 1rem 1.5rem;
+        border-radius: 0.75rem;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        transform: translateX(100%);
+        transition: transform 0.3s ease-out;
+        max-width: 400px;
+    `;
+    
+    document.body.appendChild(notification);
+    
+    // Slide in
+    setTimeout(() => {
+        notification.style.transform = 'translateX(0)';
+    }, 100);
+    
+    // Auto remove
+    setTimeout(() => {
+        notification.style.transform = 'translateX(100%)';
+        setTimeout(() => {
+            if (notification.parentElement) {
+                notification.remove();
+            }
+        }, 300);
+    }, 5000);
+}
+
+// Modern performance optimizations
+function optimizePerformance() {
+    // Preload critical images
+    const criticalImages = [
+        'https://drive.google.com/uc?export=view&id=1jAsiNhUZg2AauDW_pvXggYy0KS_0iqDS',
+        'imgs/project1_custom.jpg'
+    ];
+    
+    criticalImages.forEach(src => {
+        const link = document.createElement('link');
+        link.rel = 'preload';
+        link.as = 'image';
+        link.href = src;
+        document.head.appendChild(link);
+    });
+}
+
+// Modern intersection observer for stats counter
+function setupStatsCounter() {
+    const statNumbers = document.querySelectorAll('.stat-number');
+    
+    const statsObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const target = entry.target;
+                const finalValue = target.textContent;
+                const numericValue = parseInt(finalValue.replace(/\D/g, ''));
+                
+                if (numericValue) {
+                    animateCounter(target, 0, numericValue, finalValue);
+                    statsObserver.unobserve(target);
+                }
+            }
+        });
+    }, { threshold: 0.5 });
+    
+    statNumbers.forEach(stat => statsObserver.observe(stat));
+}
+
+function animateCounter(element, start, end, originalText) {
+    const duration = 2000;
+    const startTime = performance.now();
+    
+    function updateCounter(currentTime) {
+        const elapsed = currentTime - startTime;
+        const progress = Math.min(elapsed / duration, 1);
+        
+        const easeOutQuart = 1 - Math.pow(1 - progress, 4);
+        const currentValue = Math.floor(start + (end - start) * easeOutQuart);
+        
+        if (originalText.includes('+')) {
+            element.textContent = currentValue + '+';
+        } else if (originalText.includes('K')) {
+            element.textContent = currentValue + 'K';
+        } else {
+            element.textContent = currentValue;
+        }
+        
+        if (progress < 1) {
+            requestAnimationFrame(updateCounter);
+        }
+    }
+    
+    requestAnimationFrame(updateCounter);
+}
+
+// Modern lazy loading setup
+function setupLazyLoading() {
+    const images = document.querySelectorAll('img[loading="lazy"]');
+    
+    if ('IntersectionObserver' in window) {
+        const imageObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const img = entry.target;
+                    img.classList.add('loaded');
+                    observer.unobserve(img);
+                }
+            });
+        });
+        
+        images.forEach(img => imageObserver.observe(img));
+    }
+}
+
+// Modern error handling
+document.addEventListener('DOMContentLoaded', () => {
+    // Image error handling
+    const images = document.querySelectorAll('img');
+    images.forEach(img => {
+        img.addEventListener('error', function() {
+            this.src = 'imgs/project1_custom.jpg';
+        });
+    });
+    
+    // Initialize modern features
+    optimizePerformance();
+    setupStatsCounter();
+    setupLazyLoading();
+});
+
+// Modern window resize handling
+window.addEventListener('resize', () => {
+    // Debounce resize events
+    clearTimeout(window.resizeTimeout);
+    window.resizeTimeout = setTimeout(() => {
+        if (modal.style.display === 'flex') {
+            // Adjust modal for mobile
+            if (window.innerWidth < 768) {
+                modal.querySelector('.modal-content').style.gridTemplateColumns = '1fr';
+            }
+        }
+    }, 150);
+});
+
+// Modern accessibility improvements
+document.addEventListener('keydown', (e) => {
+    // ESC key handling
+    if (e.key === 'Escape' && modal.style.display === 'flex') {
+        closeModal();
+    }
+    
+    // Tab trapping in modal
+    if (e.key === 'Tab' && modal.style.display === 'flex') {
+        const focusableElements = modal.querySelectorAll(
+            'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'
+        );
+        const firstElement = focusableElements[0];
+        const lastElement = focusableElements[focusableElements.length - 1];
+        
+        if (e.shiftKey) {
+            if (document.activeElement === firstElement) {
+                e.preventDefault();
+                lastElement.focus();
+            }
+        } else {
+            if (document.activeElement === lastElement) {
+                e.preventDefault();
+                firstElement.focus();
+            }
+        }
+    }
+});
+
+// Modern scroll progress indicator
+function setupScrollProgress() {
+    const progressBar = document.createElement('div');
+    progressBar.className = 'scroll-progress';
+    progressBar.style.cssText = `
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 0%;
+        height: 3px;
+        background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+        z-index: 10000;
+        transition: width 0.1s ease-out;
+    `;
+    document.body.appendChild(progressBar);
+    
+    window.addEventListener('scroll', () => {
+        const scrollPercent = (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100;
+        progressBar.style.width = scrollPercent + '%';
+    });
+}
+
+// Initialize scroll progress
+document.addEventListener('DOMContentLoaded', setupScrollProgress);

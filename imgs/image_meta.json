@@ -1,0 +1,886 @@
+[
+  {
+    "query": "A modern university or educational building",
+    "image_info": {
+      "url": "https://amazingarchitecture.com/storage/files/1/Articles/building/university_of_vrginia.jpeg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 673721,
+      "width": 1500,
+      "height": 1000,
+      "total_pixels": 1500000,
+      "basic_score": 0.9107907373531167,
+      "file_name": "university_campus_aerial_architecture_fall.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 90.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image provides an excellent, high-resolution aerial view of a university campus, clearly showcasing various architectural styles of its buildings. While not exclusively 'modern,' it perfectly aligns with 'university campus building architecture' and depicts educational buildings with professional quality and composition.",
+      "file_name": "university_campus_aerial_architecture_fall.jpg",
+      "caption": "An expansive aerial photograph captures the scenic University of Virginia campus during autumn, showcasing its diverse architectural styles, including the iconic Rotunda in the background and prominent brick buildings, nestled amidst vibrant fall foliage under a clear blue sky.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A modern university or educational building",
+    "image_info": {
+      "url": "https://media.architecturaldigest.com/photos/58ac7548a4527904a46a63dc/master/w_1600%2Cc_limit/6%2520-%2520Lassonde%2520Studios%2520-%2520Credit%2520CannonDesign.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 274958,
+      "width": 1600,
+      "height": 1070,
+      "total_pixels": 1712000,
+      "basic_score": 0.8373825994535106,
+      "file_name": "modern_university_campus_building_copper_architecture.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image perfectly depicts a modern university building with distinctive architecture, fulfilling both the search query and prompt. It exhibits excellent clarity, professional composition, and is free of any watermarks.",
+      "file_name": "modern_university_campus_building_copper_architecture.jpg",
+      "caption": "A striking modern university or educational building, featuring a unique facade of geometric copper-toned panels and large reflective windows under a dynamic sky with white clouds. The building's contemporary design includes sharp angles and a substantial overhang, creating a visually engaging architectural statement. Concrete pathways and neatly mulched landscaping with young trees and grasses lead towards the main entrance, implying a well-maintained campus environment.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A modern university or educational building",
+    "image_info": {
+      "url": "https://media.architecturaldigest.com/photos/58ac753b5bf3275151855386/master/w_1600%2Cc_limit/1%2520-%2520Moody%2520Center%2520-%2520%2520Credit%2520Nash%2520Baker.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 243740,
+      "width": 1600,
+      "height": 1087,
+      "total_pixels": 1739200,
+      "basic_score": 0.8270068947509951,
+      "file_name": "modern_university_campus_building_architecture_dusk.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 98.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 97.0,
+      "explanation": "The image perfectly matches the search query and prompt, showcasing a distinctively modern architectural style suitable for a university or educational building. It boasts excellent clarity, professional lighting, and a strong composition, with no watermarks detected.",
+      "file_name": "modern_university_campus_building_architecture_dusk.jpg",
+      "caption": "An exterior view of a striking modern university or educational building at dusk. The contemporary architecture features dark grey brickwork, large rectangular windows, and a prominent large, curved opening on the upper facade, revealing an illuminated interior. The building stands on white pillars over a ground floor with glass walls, and a paved walkway leads through a grassy area towards the entrance. The subtle blue sky of twilight enhances the building's warm interior lighting.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A modern university or educational building",
+    "image_info": {
+      "url": "https://www.rlba.com/wp-content/uploads/2022/05/CAED_KGR5914-lr-1620x1080.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 442713,
+      "width": 1620,
+      "height": 1080,
+      "total_pixels": 1749600,
+      "basic_score": 0.837120190311588,
+      "file_name": "oakland_university_modern_campus_building_architecture.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 98.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image perfectly matches the search query and prompt, showcasing a striking modern university building with clear 'Oakland University' banners. It exhibits excellent clarity, sharpness, and professional composition with natural lighting, vibrant colors, and no watermarks.",
+      "file_name": "oakland_university_modern_campus_building_architecture.jpg",
+      "caption": "An expansive exterior view of a modern university building on a sunny day, characterized by its distinctive architecture featuring expansive glass facades and warm-toned, vertical wood paneling. The structure boasts cantilevered sections and varying rooflines, creating a dynamic and contemporary aesthetic. It is situated on a meticulously maintained university campus with lush green lawns, red brick pathways, black lampposts adorned with 'Oakland University' banners, and mature trees in the background. A clear blue sky with fluffy white clouds provides a serene backdrop, and colorful potted flowers are visible in the foreground. Several individuals can be seen walking along the pathways, adding a sense of scale and activity.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A stunning modern architecture building with glass facade for hero background",
+    "image_info": {
+      "url": "https://bendheim.com/wp-content/uploads/2017/12/south-street-seaport-channel-glass-walls-3-900x500.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 131957,
+      "width": 900,
+      "height": 500,
+      "total_pixels": 450000,
+      "basic_score": 0.8457378942438181,
+      "file_name": "stunning_modern_building_glass_facade_illuminated_stairs_night.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 98.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 97.0,
+      "explanation": "The image perfectly matches the search query and prompt. It features a stunning modern building with an illuminated glass facade and a prominent exterior. The clarity is excellent, with no watermarks. The composition and lighting are outstanding, making it ideal for a hero background.",
+      "file_name": "stunning_modern_building_glass_facade_illuminated_stairs_night.jpg",
+      "caption": "A breathtaking night view of a contemporary architectural building featuring an illuminated glass facade and a striking exterior. The building is flanked by beautifully lit wooden steps, creating a dramatic visual effect with reflections on the damp ground under a dark blue twilight sky. This modern structure exemplifies innovative design.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A stunning modern architecture building with glass facade for hero background",
+    "image_info": {
+      "url": "https://in.saint-gobain-glass.com/sites/in.saint-gobain-glass.com/files/2025-06/Glass%20facades.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 130935,
+      "width": 1820,
+      "height": 820,
+      "total_pixels": 1492400,
+      "basic_score": 0.8408849691195638,
+      "file_name": "modern-architecture-glass-facade-building-exterior.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image is an excellent match for both the search query and prompt, showcasing a stunning, modern building with a prominent glass facade. The clarity is very good, and the composition is professional, making it highly suitable for a hero background. There are no watermarks.",
+      "file_name": "modern-architecture-glass-facade-building-exterior.jpg",
+      "caption": "A dynamic exterior view of a contemporary office building featuring a striking blue-tinted glass facade and clean architectural lines, reflecting the clear sky. The modern design is ideal for a hero background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A stunning modern architecture building with glass facade for hero background",
+    "image_info": {
+      "url": "https://images.adsttc.com/media/images/57f9/4b3e/e58e/ce3e/7b00/0258/newsletter/Elbphilharmonie_Instagram_Frank_Thiel.jpg?1475955504",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 166687,
+      "width": 750,
+      "height": 750,
+      "total_pixels": 562500,
+      "basic_score": 0.8793442490812926,
+      "file_name": "elbphilharmonie_hamburg_modern_glass_facade_architecture.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 98.0,
+      "explanation": "The image is an exceptional match for the search query and prompt. It clearly depicts a stunning modern architectural building with a distinctive glass facade. The clarity is superb, with sharp details and vibrant colors, making it highly suitable for a 'hero background'. There are no visible watermarks.",
+      "file_name": "elbphilharmonie_hamburg_modern_glass_facade_architecture.jpg",
+      "caption": "A stunning upward-angle photograph of the Elbphilharmonie concert hall in Hamburg, Germany, showcasing its magnificent modern architecture. The building features a dramatically wavy, glass facade that reflects the sky, composed of a intricate pattern of transparent, reflective, and opaque panels, some housing unique, deep-set window structures. The translucent glass edifice sits atop a robust, textured red brick base, all presented against a clear blue sky with soft clouds.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A beautiful modern residential villa for architecture portfolio",
+    "image_info": {
+      "url": "https://archello.s3.eu-central-1.amazonaws.com/images/2018/10/11/Contemporary-Modern-House-Design-6.1539270983.8601.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 821336,
+      "width": 1240,
+      "height": 800,
+      "total_pixels": 992000,
+      "basic_score": 0.9711372876705057,
+      "file_name": "modern_residential_villa_architecture_portfolio.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 98.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image perfectly matches the search query and prompt, showcasing a stunning modern residential villa with clear architectural details. It is highly detailed, well-composed, and professionally rendered, making it ideal for an architecture portfolio. There are no watermarks.",
+      "file_name": "modern_residential_villa_architecture_portfolio.jpg",
+      "caption": "An exterior view of a luxurious, modern residential villa with white facades, large glass windows, and dark accents, set against a soft evening or early morning sky. The multi-level house features balconies with black railings, illuminated outdoor pathways, and lush green landscaping with palm trees and various plants. The design emphasizes clean lines and contemporary aesthetics, suitable for a high-end architecture portfolio.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A beautiful modern residential villa for architecture portfolio",
+    "image_info": {
+      "url": "https://images.adsttc.com/media/images/5016/2e2a/28ba/0d15/9800/0fc3/large_jpg/stringio.jpg?1414284560",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 192336,
+      "width": 1280,
+      "height": 853,
+      "total_pixels": 1091840,
+      "basic_score": 0.9421685010375709,
+      "file_name": "modern_black_waterfront_villa_architecture.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 98.0,
+      "explanation": "The image perfectly matches the search query and prompt, showcasing a beautiful, modern residential villa with distinctive architecture. It is highly clear, free of watermarks, and professionally composed, making it ideal for an architectural portfolio.",
+      "file_name": "modern_black_waterfront_villa_architecture.jpg",
+      "caption": "A stunning, dark-toned modern residential villa with multiple stacked levels and large windows, situated directly on a tranquil canal. The contemporary architecture contrasts with traditional brick houses in the background under a clear blue sky, highlighting its unique design for an architectural portfolio.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A modern cultural center or community building",
+    "image_info": {
+      "url": "https://images.adsttc.com/media/images/64a9/e247/5921/1864/a0d0/20da/newsletter/community-center-of-fragrant-lake-line-plus-studio_5.jpg?1688855134",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 95545,
+      "width": 750,
+      "height": 422,
+      "total_pixels": 316500,
+      "basic_score": 0.799439528827389,
+      "file_name": "modern_architectural_cultural_community_center_dusk.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 98.0,
+      "watermark_score": 100.0,
+      "overall_score": 97.0,
+      "explanation": "The image is highly relevant, showcasing a modern architectural design that perfectly fits the description of a cultural or community building. The clarity and resolution are outstanding, with sharp details and excellent lighting. There are no watermarks. The composition is professional, highlighting the building's unique features at dusk.",
+      "file_name": "modern_architectural_cultural_community_center_dusk.jpg",
+      "caption": "An architectural photograph captured at dusk, showcasing a striking modern cultural or community building. The structure features a distinctive undulating roofline, extensive glass facades revealing illuminated interiors, and a glass-railed terrace. The contemporary design is set against a soft evening sky, emphasizing its sleek lines and inviting public spaces.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A modern cultural center or community building",
+    "image_info": {
+      "url": "https://static.dezeen.com/uploads/2012/11/dezeen_Cultural-Center-in-Nevers_ss_3.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 60711,
+      "width": 784,
+      "height": 560,
+      "total_pixels": 439040,
+      "basic_score": 0.8339242205717492,
+      "file_name": "modern_cultural_community_center_wood_facade_steps_skaters.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 98.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image perfectly matches the search query and prompt, depicting a modern architectural building that strongly resembles a cultural or community center with its large public steps and clear, contemporary design. The image boasts excellent clarity, sharp focus, and no watermarks. The composition is strong, showcasing the building's aesthetic and suggesting community interaction, leading to a high overall quality score.",
+      "file_name": "modern_cultural_community_center_wood_facade_steps_skaters.jpg",
+      "caption": "A stunning exterior view of a modern cultural or community center featuring a striking wooden slatted facade, large concrete steps, and a glass-enclosed ground floor. Several individuals are seen skateboarding on the steps, highlighting the building's role as a dynamic public space. The sky is clear with sparse clouds, illuminated by bright daylight.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A modern cultural center or community building",
+    "image_info": {
+      "url": "https://worldarchitecture.org/files/bin/?file=dc854b50fa646b04f86d689924d58747.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 202139,
+      "width": 1440,
+      "height": 576,
+      "total_pixels": 829440,
+      "basic_score": 0.8766023812270773,
+      "file_name": "modern_wavy_cultural_community_center_architecture_waterfront.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 85.0,
+      "watermark_score": 100.0,
+      "overall_score": 88.0,
+      "explanation": "The image is highly relevant to the search query, depicting a distinctly modern and curvilinear architectural design that fits the description of a cultural or community center. The clarity is good for an architectural rendering, showcasing details of the building and its surroundings. There are no watermarks. The overall composition is professional, though the artistic overlay of hand-drawn clouds and birds, while charming, is a stylistic choice that slightly deviates from a pure architectural visualization.",
+      "file_name": "modern_wavy_cultural_community_center_architecture_waterfront.jpg",
+      "caption": "An aerial architectural rendering captures a magnificent modern cultural or community center, distinguished by its undulating, light-brown wooden facade. The curvilinear building is nestled within expansive green parkland, situated elegantly along a waterfront with an adjacent road, hinting at a vibrant urban integration. Stylized hand-drawn clouds and swallows enhance the artistic presentation of this contemporary architectural concept.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A modern cultural center or community building",
+    "image_info": {
+      "url": "https://images.adsttc.com/media/images/5c39/61c8/08a5/e53e/5200/0071/newsletter/%E9%B8%9F%E7%9E%B0%E7%A4%BE%E5%8C%BA%E6%96%87%E5%8C%96%E4%B8%AD%E5%BF%83.jpg?1547264432",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 169351,
+      "width": 750,
+      "height": 562,
+      "total_pixels": 421500,
+      "basic_score": 0.8427806147021079,
+      "file_name": "modern_cultural_community_center_aerial_view_architecture.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 100.0,
+      "watermark_score": 100.0,
+      "overall_score": 98.0,
+      "explanation": "The image highly matches the query and prompt, showcasing a modern architectural complex that appears to be a cultural or community center due to its scale, design, and extensive public landscaping. It features excellent clarity, professional composition, and is completely free of watermarks.",
+      "file_name": "modern_cultural_community_center_aerial_view_architecture.jpg",
+      "caption": "An immaculate aerial top-down view captures a sophisticated modern cultural or community center building. The contemporary architecture features dark-tiled roofs, many equipped with solar panels, and internal courtyards. It is seamlessly integrated with expansive, intricately designed green spaces, winding pedestrian pathways, decorative garden elements, and a serene water feature, all suggesting a well-planned public or communal facility.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A modern cultural center or community building",
+    "image_info": {
+      "url": "https://images.adsttc.com/media/images/5d67/eb85/284d/d157/a000/00a5/newsletter/20170203_PROD_13_1031.jpg?1567091580",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 106472,
+      "width": 750,
+      "height": 500,
+      "total_pixels": 375000,
+      "basic_score": 0.8206784585058797,
+      "file_name": "modern_concrete_cultural_community_center_architecture.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 100.0,
+      "watermark_score": 100.0,
+      "overall_score": 98.0,
+      "explanation": "The image is highly relevant to the search query and prompt, showcasing a distinctively modern architectural style suitable for a cultural or community center. The clarity is excellent, with sharp details and professional composition. There are no watermarks, contributing to its high overall quality.",
+      "file_name": "modern_concrete_cultural_community_center_architecture.jpg",
+      "caption": "An impressive exterior view of a modern cultural or community center, featuring striking textured concrete or earthen-toned walls, wide public stairs, and a sweeping walkway. The building's contemporary design, with clean lines and a harmonious blend of materials, is set against a vibrant blue sky with sparse clouds and complemented by arid-climate landscaping.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A professional headshot photo of a female architect for portfolio profile",
+    "image_info": {
+      "url": "https://images.squarespace-cdn.com/content/v1/5a58ddef7131a5bcf998ff80/1527157680806-Z4BPU0HEHIB18GFWFJQ3/headshot.jpg",
+      "img_format": "WEBP",
+      "mode": "RGB",
+      "file_size": 48560,
+      "width": 858,
+      "height": 1072,
+      "total_pixels": 919776,
+      "basic_score": 0.91558648967825,
+      "file_name": "professional_female_headshot_black_white_portrait.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 80.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 90.0,
+      "explanation": "The image is a high-quality, professional black and white headshot of a woman, which perfectly matches the 'professional female headshot' aspect of the query. It's sharp, well-lit, and suitable for a portfolio. However, it lacks any specific visual cues or context to identify her as an architect, which reduces its direct relevance to that specific profession.",
+      "file_name": "professional_female_headshot_black_white_portrait.jpg",
+      "caption": "A striking black and white professional headshot portrait of a smiling woman with short dark hair, wearing a sheer collared blouse, against a plain white background. Her gaze is direct, conveying confidence and approachability.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A professional headshot photo of a female architect for portfolio profile",
+    "image_info": {
+      "url": "https://media.istockphoto.com/id/1298074216/photo/portrait-of-female-architect.jpg?s=612x612&w=0&k=20&c=6In9VAbjA16ibptaRnFK5sL_RCkTuGelojIXKf-uejs=",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 27680,
+      "width": 612,
+      "height": 408,
+      "total_pixels": 249696,
+      "basic_score": 0.7663286221603867,
+      "file_name": "professional_female_architect_portfolio_portrait.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 98.0,
+      "watermark_score": 100.0,
+      "overall_score": 97.0,
+      "explanation": "The image perfectly matches the criteria for a 'professional female portrait headshot'. The subject is clearly professional, well-dressed, and posed appropriately. The background, with what appears to be architectural drawings on the wall and a bright, modern window, subtly but effectively hints at the 'architect' aspect, making it highly relevant to the search query. The clarity and composition are excellent, and there are no watermarks.",
+      "file_name": "professional_female_architect_portfolio_portrait.jpg",
+      "caption": "A professional portrait of a confident young woman with dark, wavy hair and bangs, wearing a striped button-up shirt and dark skirt, leaning against a wall with faint architectural sketches. Her hands are clasped gently in front of her, and she offers a warm, professional smile to the camera. A large, bright window provides natural light in the background, suggesting an office or studio setting, ideal for a professional portfolio profile.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A luxury apartment building with contemporary design",
+    "image_info": {
+      "url": "https://www.archpaper.com/wp-content/uploads/2022/06/Pininfarina_Light_Towers_Fachada_A_p00-1280x720.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 125316,
+      "width": 1280,
+      "height": 720,
+      "total_pixels": 921600,
+      "basic_score": 0.9323991000051,
+      "file_name": "luxury_apartment_building_modern_architecture_dusk.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 98.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 97.0,
+      "explanation": "The image perfectly matches the search query and prompt, showcasing luxurious apartment buildings with distinct contemporary architecture and integrated greenery. The clarity is excellent, with sharp details and appealing dusk lighting. There are no watermarks, making it ideal for immediate use.",
+      "file_name": "luxury_apartment_building_modern_architecture_dusk.jpg",
+      "caption": "An architectural render of two interconnected luxury apartment buildings featuring distinctive contemporary design with curved balconies, extensive glass facades, and integrated green terraces. The scene is set at dusk or dawn, with warm interior lights illuminating the structures and lush landscaping, including palm trees, a swimming pool, and a street with cars in the foreground.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A luxury apartment building with contemporary design",
+    "image_info": {
+      "url": "https://cdn.alucobond.3acompositesusa.com/2017/03/Encore_Luxury_Apartments_Minneapolis_ESG_Architecture_Design_Alucobond_Plus_Berwald_Roofing_Sheet_Metal_Bergerson_Photography_2.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 317176,
+      "width": 1400,
+      "height": 933,
+      "total_pixels": 1306200,
+      "basic_score": 0.9320830286532151,
+      "file_name": "modern_luxury_apartment_building_contemporary_architecture.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 90.0,
+      "explanation": "The image perfectly matches the search query and prompt, showcasing a modern, luxurious apartment building with contemporary design elements. It has excellent clarity, no watermarks, and is professionally composed with good lighting, making it a high-quality visual asset.",
+      "file_name": "modern_luxury_apartment_building_contemporary_architecture.jpg",
+      "caption": "A wide-angle exterior shot of a sleek, contemporary luxury apartment building under a partly cloudy sky. The multi-story structure features a striking modern design with a mix of grey and metallic paneling, large reflective windows, and numerous glass-fronted balconies. The building stands prominently along a paved street, reflecting an upscale urban aesthetic.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A luxury apartment building with contemporary design",
+    "image_info": {
+      "url": "http://www.contemporist.com/wp-content/uploads/2018/08/modern-architecture-building-design-wood-010818-121-01-800x613.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 194810,
+      "width": 800,
+      "height": 613,
+      "total_pixels": 490400,
+      "basic_score": 0.8649393582838518,
+      "file_name": "luxury_modern_apartment_building_wood_facade.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 98.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 96.0,
+      "explanation": "The image perfectly matches the search query and prompt, showcasing a striking luxury apartment building with a clear contemporary design. The architectural details, such as the wooden slat facade and unique window structures, are well-captured. The image is exceptionally clear, professionally composed, and free of watermarks, making it an excellent visual asset.",
+      "file_name": "luxury_modern_apartment_building_wood_facade.jpg",
+      "caption": "A stunning exterior view of a modern luxury apartment building featuring a distinctive contemporary design with vertical wooden slats, large windows, and unique house-shaped balcony enclosures. The ground floor displays a warmly lit interior behind large glass panels, surrounded by lush trees under evening or dusk light, highlighting the sophisticated architecture.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A seaside boutique hotel with modern design",
+    "image_info": {
+      "url": "https://hoteldesigns.net/wp-content/uploads/2022/02/Sumei-Skyline-Coast-Boutique-Hotel-gs-design-7.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 252591,
+      "width": 1600,
+      "height": 1000,
+      "total_pixels": 1600000,
+      "basic_score": 0.8634091547654997,
+      "file_name": "modern_seaside_boutique_hotel_wavy_pool_ocean_view.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 98.0,
+      "watermark_score": 100.0,
+      "overall_score": 97.0,
+      "explanation": "The image perfectly matches the search query and prompt, depicting a highly modern and stylish seaside boutique hotel interior. It features unique architecture, contemporary furniture, and a stunning ocean view. The clarity is excellent, and there are no watermarks. The composition is professional and visually appealing.",
+      "file_name": "modern_seaside_boutique_hotel_wavy_pool_ocean_view.jpg",
+      "caption": "A breathtaking interior view of a modern seaside boutique hotel, showcasing a unique, wavy-shaped indoor pool that seamlessly connects to arched windows overlooking the turquoise ocean and lush palm trees. The minimalist design features pristine white walls, contemporary sculptural furniture including chairs and tables, and a serene atmosphere, embodying sophisticated coastal architecture.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A seaside boutique hotel with modern design",
+    "image_info": {
+      "url": "https://images.adsttc.com/media/images/6202/aa16/28b7/b532/5a1a/ec0e/newsletter/sumei-skyline-coast-boutique-hotel-gs-design-28.jpg?1644341806",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 62044,
+      "width": 750,
+      "height": 539,
+      "total_pixels": 404250,
+      "basic_score": 0.8236960131952363,
+      "file_name": "modern_seaside_boutique_hotel_terrace_view.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 98.0,
+      "clarity_score": 97.0,
+      "watermark_score": 100.0,
+      "overall_score": 97.0,
+      "explanation": "The image is an excellent match for the search query and prompt, perfectly showcasing a modern seaside aesthetic that strongly suggests a boutique hotel. The architecture is distinctly contemporary and minimalist, with clean white lines and arches. Clarity is superb, with sharp details and vibrant colors, and there are no watermarks. The composition is professional and visually appealing, framed beautifully by the foreground arch.",
+      "file_name": "modern_seaside_boutique_hotel_terrace_view.jpg",
+      "caption": "A stunning, minimalist white outdoor terrace of a modern boutique hotel, offering panoramic views of the clear turquoise sea under a brilliant blue sky. The luxurious setting features contemporary white lounge furniture, a pool-like water feature, and elegant decorative archways, all framed by a graceful architectural arch in the foreground, embodying a sophisticated seaside escape.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A seaside boutique hotel with modern design",
+    "image_info": {
+      "url": "https://cdn.seasidefl.com/wp-content/uploads/2024/03/05185852/003_TheCourt_Bgodbee_20210924-1-HQ-914x560.webp",
+      "img_format": "WEBP",
+      "mode": "RGB",
+      "file_size": 106446,
+      "width": 914,
+      "height": 560,
+      "total_pixels": 511840,
+      "basic_score": 0.8661639175842378,
+      "file_name": "seaside_white_contemporary_architecture_boutique_hotel.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 90.0,
+      "clarity_score": 100.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image perfectly matches the 'seaside architecture' aspect of the query with its distinct coastal setting and building style. The design leans contemporary, aligning with 'modern design', and the unique structure could easily represent a 'boutique hotel' or luxury guesthouse. Clarity, composition, and lighting are all excellent, with no watermarks.",
+      "file_name": "seaside_white_contemporary_architecture_boutique_hotel.jpg",
+      "caption": "A striking white, multi-story building with a contemporary coastal architectural design, featuring a distinct upper observation deck and clean lines, stands at the end of a meticulously maintained lush green lawn. The property is framed by vibrant green palm trees and tropical foliage, evoking a serene and upscale seaside atmosphere, ideal for a boutique hotel or luxury residence.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A seaside boutique hotel with modern design",
+    "image_info": {
+      "url": "https://www.seasideporta.com/gallery/hotel/exterior3.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 882616,
+      "width": 1200,
+      "height": 800,
+      "total_pixels": 960000,
+      "basic_score": 0.9707431000423575,
+      "file_name": "seaside-modern-blue-hotel-architecture-twilight.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 85.0,
+      "clarity_score": 100.0,
+      "watermark_score": 100.0,
+      "overall_score": 90.0,
+      "explanation": "The image is highly relevant to a seaside hotel and features distinct architecture. The blue and white color scheme and clean lines suggest a modern design, and while its 'boutique' nature isn't explicitly confirmed, the unique appearance supports it. The image is exceptionally clear, free of watermarks, and professionally composed with appealing twilight lighting.",
+      "file_name": "seaside-modern-blue-hotel-architecture-twilight.jpg",
+      "caption": "A vibrant blue and white seaside hotel or motel, possibly a boutique establishment, stands illuminated at twilight with its lights glowing. The multi-story building features numerous balconies and a distinctive tower structure, set against a deep blue and pink sky, with a sandy, grassy foreground and a road suggesting a coastal location.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A seaside boutique hotel with modern design",
+    "image_info": {
+      "url": "https://images.adsttc.com/media/images/6202/aa14/28b7/b532/5a1a/ec09/newsletter/sumei-skyline-coast-boutique-hotel-gs-design-18.jpg?1644341811",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 78634,
+      "width": 750,
+      "height": 556,
+      "total_pixels": 417000,
+      "basic_score": 0.8306528560874802,
+      "file_name": "modern-seaside-boutique-hotel-architecture-infinity-pool-ocean-view.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 98.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 97.0,
+      "explanation": "The image is an exceptional match for the search query and prompt, showcasing modern seaside architecture characteristic of a boutique hotel. The composition is artistic, featuring leading lines of arches and a captivating view of an infinity pool blending into the ocean. Clarity is excellent, and there are no watermarks.",
+      "file_name": "modern-seaside-boutique-hotel-architecture-infinity-pool-ocean-view.jpg",
+      "caption": "A stunning view inside a modern seaside boutique hotel, showcasing a long hallway with elegant white arched ceilings and walls. The hallway leads to an open-air area with a sleek infinity pool that seamlessly blends with the vast blue ocean under a clear sky, highlighting minimalist architectural design and a luxurious, serene atmosphere.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A modern commercial office building for portfolio project",
+    "image_info": {
+      "url": "https://deq0lwah6h8rm.cloudfront.net/s3/images/kirksey-kentico-13-clean/hg/files/kirkseyarchitecture/9b/9bd0028d-7a34-4507-8306-564f4d35cc49.jpg?crop=252,0,-252,-0&maxwidth=400",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 54292,
+      "width": 400,
+      "height": 400,
+      "total_pixels": 160000,
+      "basic_score": 0.7374694915696982,
+      "file_name": "modern_glass_commercial_office_buildings_architecture.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 98.0,
+      "explanation": "The image is perfectly relevant to both the search query and prompt, showcasing modern commercial office building architecture suitable for a portfolio. It exhibits excellent clarity, professional composition, and appears to be a high-quality rendering. There are no watermarks present.",
+      "file_name": "modern_glass_commercial_office_buildings_architecture.jpg",
+      "caption": "A dynamic exterior view of two contemporary commercial office buildings with extensive reflective glass facades, designed with modern architectural principles. The image captures the structures under a bright sky, featuring well-integrated street-level retail spaces, landscaped areas, and urban infrastructure including roads and subtle vehicle presence, making it an ideal representation for an architectural portfolio project.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A modern commercial office building for portfolio project",
+    "image_info": {
+      "url": "https://deq0lwah6h8rm.cloudfront.net/s3/images/kirksey-kentico-13-clean/hg/files/kirkseyarchitecture/bc/bcdb0bd2-18da-486f-88d1-c9d4a57b331a.jpg?crop=267.5,0,-267.5,-0&maxwidth=400&width=400",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 39109,
+      "width": 400,
+      "height": 400,
+      "total_pixels": 160000,
+      "basic_score": 0.7346324873358664,
+      "file_name": "modern_glass_commercial_office_building_architecture.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 98.0,
+      "explanation": "The image perfectly matches both the search query and prompt, showcasing a modern commercial office building with exceptional clarity and professional composition. There are no watermarks present, making it ideal for a portfolio project.",
+      "file_name": "modern_glass_commercial_office_building_architecture.jpg",
+      "caption": "A striking modern commercial office building, featuring a prominent glass facade that reflects the clear blue sky and warm hues of sunset or sunrise. A large, mature green tree stands in front of the building, complemented by well-maintained landscaping and a paved entrance area. The structure displays contemporary architectural design with clean lines and multiple stories, making it suitable for a high-end corporate environment.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A modern commercial office building for portfolio project",
+    "image_info": {
+      "url": "https://images.adsttc.com/media/images/61df/d239/f82a/1401/65d6/9096/newsletter/parham-taghioff-2.jpg?1642058327",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 264637,
+      "width": 750,
+      "height": 663,
+      "total_pixels": 497250,
+      "basic_score": 0.8692207317194214,
+      "file_name": "modern_commercial_office_building_unique_facade.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image perfectly depicts a modern commercial office building with a distinctive architectural design, making it highly relevant for a portfolio project. The clarity is excellent, and there are no watermarks, contributing to its professional quality and strong composition.",
+      "file_name": "modern_commercial_office_building_unique_facade.jpg",
+      "caption": "A striking modern commercial office building featuring a unique patterned facade of reddish-brown perforated panels, glass windows, and curved architectural lines under a bright blue sky. The multi-story structure showcases contemporary design, ideal for an architectural portfolio.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A modern commercial office building for portfolio project",
+    "image_info": {
+      "url": "https://bimsmithstorage2.blob.core.windows.net/news-content/2020723_b_office-building-designs-architectures-ideas_office-decoration.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 107295,
+      "width": 790,
+      "height": 465,
+      "total_pixels": 367350,
+      "basic_score": 0.8162041080516554,
+      "file_name": "modern_commercial_office_building_architecture_stone_glass_twilight_exterior.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image perfectly matches the search query and prompt, showcasing a modern commercial office building with excellent architectural detail. It is clear, well-composed, and free of watermarks, making it ideal for a portfolio project.",
+      "file_name": "modern_commercial_office_building_architecture_stone_glass_twilight_exterior.jpg",
+      "caption": "An exterior wide shot of a modern commercial office building, prominently featuring light-colored stone cladding, large glass curtain walls, and contemporary design elements. Captured at dusk or twilight, the interior lights illuminate the building, creating a warm glow that reflects on the glass surfaces. The building, which appears to have a 'SEDL' sign at its entrance, is surrounded by well-maintained landscaping with young trees and is situated alongside a paved road under a soft, gradient sky.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A modern commercial office building for portfolio project",
+    "image_info": {
+      "url": "https://static1.gensler.com/uploads/hero_element/20935/thumb_desktop/thumbs/200Park_2000x1125_1673461334_1024x576.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 362379,
+      "width": 1024,
+      "height": 576,
+      "total_pixels": 589824,
+      "basic_score": 0.9040490847718133,
+      "file_name": "modern_commercial_office_building_rooftop_terrace_architecture_urban_setting.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image is highly relevant, perfectly depicting modern commercial office building architecture with an integrated rooftop terrace. Its clarity, composition, and professional quality are excellent, making it very suitable for a portfolio project. No watermarks are present.",
+      "file_name": "modern_commercial_office_building_rooftop_terrace_architecture_urban_setting.jpg",
+      "caption": "An aerial perspective capturing a sleek, modern commercial office building with extensive glass facades, overlooking an urban landscape. In the foreground, a stylish rooftop terrace serves as an amenity space, furnished with contemporary outdoor seating and planters with lush greenery. Several business professionals are seen interacting on the terrace, with some observing the surrounding cityscape and others engaged in conversation or work. The architecture showcases clean lines and reflective surfaces, ideal for a contemporary portfolio.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "An eco-friendly sustainable building design",
+    "image_info": {
+      "url": "https://static.euronews.com/articles/stories/04/01/13/28/808x1077_cmsv2_7f4a8adc-e214-578b-b62d-bd8995f64ce4-4011328.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 238517,
+      "width": 808,
+      "height": 1077,
+      "total_pixels": 870216,
+      "basic_score": 0.9209484540426054,
+      "file_name": "sustainable_green_eco_friendly_architecture_building.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 98.0,
+      "explanation": "The image perfectly matches the search query and prompt, showcasing a striking high-rise building completely integrated with lush greenery on every balcony, epitomizing sustainable and eco-friendly architecture. The image quality is exceptional, with clear details and professional composition, free of any watermarks.",
+      "file_name": "sustainable_green_eco_friendly_architecture_building.jpg",
+      "caption": "A stunning high-angle shot of a modern, eco-friendly high-rise building, featuring multiple cantilevered balconies densely covered with trees and shrubs, creating a vertical forest aesthetic. The innovative design embodies sustainable green architecture, set against a dramatic, cloudy sky with hints of warm light, in an urban environment.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "An eco-friendly sustainable building design",
+    "image_info": {
+      "url": "https://rmjm.com/wp-content/uploads/2021/11/8594123469_9a29317c0e_o.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 740684,
+      "width": 1929,
+      "height": 1054,
+      "total_pixels": 2033166,
+      "basic_score": 0.7596364066266206,
+      "file_name": "gardens_by_the_bay_singapore_sustainable_architecture_night.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 98.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image is exceptionally relevant, showcasing the iconic Supertrees and conservatories at Gardens by the Bay in Singapore, which are prime examples of sustainable and eco-friendly architecture. The clarity is outstanding, with sharp details, vibrant colors, and excellent lighting. There are no watermarks. The composition is professional and visually stunning, making it a high-quality representation of the search query and prompt.",
+      "file_name": "gardens_by_the_bay_singapore_sustainable_architecture_night.jpg",
+      "caption": "An awe-inspiring nocturnal view of the illuminated Supertrees and the conservatories (Flower Dome or Cloud Forest) at Gardens by the Bay in Singapore. This iconic landscape exemplifies sustainable, green architecture and eco-friendly design, featuring vertical gardens and climate-controlled biomes amidst lush tropical foliage and a tranquil water body, all glowing under a deep blue twilight sky.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "An eco-friendly sustainable building design",
+    "image_info": {
+      "url": "https://www.iberdrola.com/documents/20125/40339/edificios_746x419.jpg/06048f36-7858-67df-9926-893ccace2bf1?t=1627284255061",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 93250,
+      "width": 746,
+      "height": 419,
+      "total_pixels": 312574,
+      "basic_score": 0.7977927128262937,
+      "file_name": "eco_friendly_green_building_vertical_garden_facade.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 98.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 97.0,
+      "explanation": "The image is highly relevant to the search query and prompt, perfectly illustrating sustainable and eco-friendly green architecture. It is clear, well-composed, and free of watermarks, making it an excellent visual representation of the concept.",
+      "file_name": "eco_friendly_green_building_vertical_garden_facade.jpg",
+      "caption": "A striking low-angle view of a modern high-rise building showcasing innovative sustainable architecture, with its entire facade covered in a lush, vibrant green vertical garden. The living wall features various types of dense green plants, creating an eco-friendly and biophilic design. Windows are interspersed throughout the green wall, reflecting the sky and sun, highlighting the integration of nature into urban development.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "An eco-friendly sustainable building design",
+    "image_info": {
+      "url": "https://parametric-architecture.com/wp-content/uploads/2023/08/ACROS-Fukuoka-Prefectural-International-Hall.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 411226,
+      "width": 1500,
+      "height": 1005,
+      "total_pixels": 1507500,
+      "basic_score": 0.8992566046179024,
+      "file_name": "sustainable_green_terraced_building_facade.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 98.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image perfectly matches the search query and prompt, showcasing a building extensively covered in greenery, which is a prime example of green and sustainable architecture. The clarity is excellent, with sharp details of the building, foliage, and surrounding environment. There are no watermarks. The composition is strong, effectively highlighting the unique design of the building.",
+      "file_name": "sustainable_green_terraced_building_facade.jpg",
+      "caption": "An impressive exterior view of a modern, multi-story building featuring a terraced design with lush, abundant greenery covering its sloped facade, creating a vibrant vertical garden. A striking glass-enclosed cylindrical structure rises on the right side. The building stands on a city street with cars and trees under a bright, clear sky, exemplifying innovative sustainable architecture and eco-friendly design.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "An eco-friendly sustainable building design",
+    "image_info": {
+      "url": "https://static.euronews.com/articles/stories/04/01/13/28/808x762_cmsv2_da40f626-0eae-58e5-9458-6f82426ee695-4011328.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 176562,
+      "width": 808,
+      "height": 762,
+      "total_pixels": 615696,
+      "basic_score": 0.8917637996499223,
+      "file_name": "sustainable-green-architecture-building-design-urban-vertical-garden.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 98.0,
+      "explanation": "The image is perfectly relevant to the search query and prompt, showcasing an exemplary 'sustainable green architecture building' with an eco-friendly design. The clarity is excellent, with sharp details of the building and lush greenery. There are no watermarks, and the overall composition and professional quality are outstanding.",
+      "file_name": "sustainable-green-architecture-building-design-urban-vertical-garden.jpg",
+      "caption": "An aerial perspective of a cutting-edge urban building, prominently featuring extensive undulating green terraces and integrated vertical gardens across its modern facade. This striking design exemplifies sustainable and eco-friendly architecture, demonstrating a harmonious blend of advanced construction and lush nature within a city environment, with a street and vehicles visible below.",
+      "recommend": true,
+      "error": ""
+    }
+  }
+]
